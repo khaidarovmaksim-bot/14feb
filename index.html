@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Валентинка</title>
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+<style>
+    body {
+        font-family: 'Dancing Script', cursive !important;
+        font-size: 40px;
+    }
+</style>
+<link rel="stylesheet" href="style.css">  
+    </head>
+    <body>
+        <canvas id="particles"></canvas>
+
+        <div class="scene">
+            <div class="valentine" id="valentine">
+                <svg viewBox="0 0 200 200" class="heart-svg">
+                    <path class="heart-left"
+                    d="M100 170 L55 115 A35 35 0 1 1 100 65 Z"
+                    fill="#B22222"/>
+                    <path class="heart-right"
+                    d="M100 170 L145 115 A35 35 0 1 0 100 65 Z"
+                    fill="#B22222"/>
+                </svg>
+
+                <div class="inside">
+                    <p>Любви тебе,<br>
+                    любимая язва❤️</p>
+                </div>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
